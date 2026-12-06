@@ -11,8 +11,6 @@
         packages = with pkgs; [
           nodejs_latest
           pnpm
-          typescript
-          typescript-language-server
           playwright-driver.browsers
         ];
 
