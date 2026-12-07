@@ -6,3 +6,8 @@ minimumReleaseAgeExclude:
   - astro@7.4.10
   - "@astrojs/react-renderer@0.1.1"
   - "@astrojs/react@7.1.7"
+update:
+  ignoreDeps:
+    - typescript
+    - playwright
+    - "@playwright/test"
